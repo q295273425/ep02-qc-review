@@ -1,0 +1,482 @@
+[
+ {
+  "cut": "s01-c1",
+  "grade": "B",
+  "window_raw": [
+   3.0,
+   6.0
+  ],
+  "file": "EP02-s01-c1-1080p.mp4",
+  "bytes": 2924548,
+  "sha256": "781caa5df4883d6a67a9a2928476b55627dbac2125236d3b97fb34b48ff6e186",
+  "dur": 3.0,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "72"
+ },
+ {
+  "cut": "s01-c2",
+  "grade": "B",
+  "window_raw": [
+   1.7,
+   4.5
+  ],
+  "file": "EP02-s01-c2-1080p.mp4",
+  "bytes": 3444816,
+  "sha256": "f510d2a9458b3dd8f06894d79a5f58afb968a5ce91bc7d801f542e2c618090f8",
+  "dur": 2.8,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "67"
+ },
+ {
+  "cut": "s01-c3",
+  "grade": "B",
+  "window_raw": [
+   5.2,
+   8.0
+  ],
+  "file": "EP02-s01-c3-1080p.mp4",
+  "bytes": 3379785,
+  "sha256": "b0990fe4ac9a8918fd750015619820f1f7ddadc99a1b7c71d59a1dbc836b6164",
+  "dur": 2.8,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "67"
+ },
+ {
+  "cut": "s01-c4",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s02-c1",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s02-c2",
+  "grade": "A",
+  "window_raw": null,
+  "file": "EP02-s02-c2-1080p.mp4",
+  "bytes": 4040411,
+  "sha256": "f2efc7abcbe22761a6213c9aae854459cd0c2d5da6e471f00bbcb0b1d672177f",
+  "dur": 3.042,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "73"
+ },
+ {
+  "cut": "s02-c3",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s03-c1",
+  "grade": "B",
+  "window_raw": [
+   2.0,
+   7.0
+  ],
+  "file": "EP02-s03-c1-1080p.mp4",
+  "bytes": 7561364,
+  "sha256": "2538b5f2ba9f1534925a8e535c65b89e3c57d22e659033dcf40754966f73bb2c",
+  "dur": 5.0,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "120"
+ },
+ {
+  "cut": "s03-c2",
+  "grade": "A",
+  "window_raw": null,
+  "file": "EP02-s03-c2-1080p.mp4",
+  "bytes": 3398675,
+  "sha256": "66e8d94310372f9956fd03b3fbf9b86f3bfaaa17cc1f372ec389828c35cf1f79",
+  "dur": 3.042,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "73"
+ },
+ {
+  "cut": "s03-c3",
+  "grade": "B",
+  "window_raw": [
+   4.2,
+   7.2
+  ],
+  "file": "EP02-s03-c3-1080p.mp4",
+  "bytes": 4244977,
+  "sha256": "c3e510fd858dbd4f4b654c9d574b05f382284d48469d29b53c5edb0f08ce1e73",
+  "dur": 3.0,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "72"
+ },
+ {
+  "cut": "s03-c4",
+  "grade": "B",
+  "window_raw": [
+   5.8,
+   8.0
+  ],
+  "file": "EP02-s03-c4-1080p.mp4",
+  "bytes": 2254795,
+  "sha256": "a67b25e968983533affc0473805df2fee5f7bf715816d2b01555b8162774d4dc",
+  "dur": 2.208,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "52"
+ },
+ {
+  "cut": "s03-c5",
+  "grade": "B",
+  "window_raw": [
+   0.0,
+   2.3
+  ],
+  "file": "EP02-s03-c5-1080p.mp4",
+  "bytes": 2857249,
+  "sha256": "c5aebea2ee02d5a42bdaea162dd694380dd68bc95df29ebbb74ac4fb9e718f4e",
+  "dur": 2.3,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "55"
+ },
+ {
+  "cut": "s04-c1",
+  "grade": "B",
+  "window_raw": [
+   0.0,
+   2.0
+  ],
+  "file": "EP02-s04-c1-1080p.mp4",
+  "bytes": 2798376,
+  "sha256": "2532db00a739cca62483fde3f8cf18b44e672f1f2a377e7eb9dec90d737729dc",
+  "dur": 2.0,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "48"
+ },
+ {
+  "cut": "s04-c2",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s04-c3",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s04-c4",
+  "grade": "B",
+  "window_raw": [
+   3.5,
+   7.8
+  ],
+  "file": "EP02-s04-c4-1080p.mp4",
+  "bytes": 4113447,
+  "sha256": "92414df3f8c8a75efb2e38699222d4a645a1623404b4150954f2c6b07fb01bf0",
+  "dur": 4.3,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "103"
+ },
+ {
+  "cut": "s05-c1",
+  "grade": "B",
+  "window_raw": [
+   1.3,
+   4.4
+  ],
+  "file": "EP02-s05-c1-1080p.mp4",
+  "bytes": 3994726,
+  "sha256": "21c154418f700ca4a982797a6ef302a796b84c3445afdc1d0469028e12b2b5be",
+  "dur": 3.124,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "74"
+ },
+ {
+  "cut": "s05-c2",
+  "grade": "B",
+  "window_raw": [
+   0.3,
+   3.5
+  ],
+  "file": "EP02-s05-c2-1080p.mp4",
+  "bytes": 4302374,
+  "sha256": "3c58eb8f89b857a9971719c67aa4505fae2f2d0c7f53942469fda1bd92beb3db",
+  "dur": 3.208,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "76"
+ },
+ {
+  "cut": "s05-c3",
+  "grade": "B",
+  "window_raw": [
+   3.7,
+   7.9
+  ],
+  "file": "EP02-s05-c3-1080p.mp4",
+  "bytes": 5630225,
+  "sha256": "e77c4dd7a2c1a77ec9b862622ab9d00443750764a7bbe256bf5d127d410f2536",
+  "dur": 4.208,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "101"
+ },
+ {
+  "cut": "s05-c4",
+  "grade": "B",
+  "window_raw": [
+   2.4,
+   4.8
+  ],
+  "file": "EP02-s05-c4-1080p.mp4",
+  "bytes": 3459176,
+  "sha256": "32e80859b3d95d2a96d45c29fb547dd99cd48ba4094726006c6f0d2c45116dd2",
+  "dur": 2.417,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "58"
+ },
+ {
+  "cut": "s06-c1",
+  "grade": "B",
+  "window_raw": [
+   0.0,
+   2.7
+  ],
+  "file": "EP02-s06-c1-1080p.mp4",
+  "bytes": 2670545,
+  "sha256": "b40a9c1b5d52289f4e47af28e22a05854cc4e05ae0af7d988372abe1afdb8a28",
+  "dur": 2.708,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "65"
+ },
+ {
+  "cut": "s06-c2",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s06-c3",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s06-c4",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s07-c1",
+  "grade": "B",
+  "window_raw": [
+   0.5,
+   2.55
+  ],
+  "file": "EP02-s07-c1-1080p.mp4",
+  "bytes": 2666915,
+  "sha256": "664a77195325ceff18b02d75f98b7e670015f21c8c0341a81a4052c669a88bec",
+  "dur": 2.05,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "49"
+ },
+ {
+  "cut": "s07-c2",
+  "grade": "B",
+  "window_raw": [
+   4.7,
+   8.0
+  ],
+  "file": "EP02-s07-c2-1080p.mp4",
+  "bytes": 4242351,
+  "sha256": "1060597b7f121c37eccf9c2d2c9e1aab51529bb0405832e97c2786e2e21e02c9",
+  "dur": 3.3,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "79"
+ },
+ {
+  "cut": "s07-c3",
+  "grade": "B",
+  "window_raw": [
+   2.1,
+   4.0
+  ],
+  "file": "EP02-s07-c3-1080p.mp4",
+  "bytes": 2657641,
+  "sha256": "47537170f5a5b6617c1ac8c0aca7b3677c8638ba5f1594adf0b4c90f4aae2d36",
+  "dur": 1.916,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "45"
+ },
+ {
+  "cut": "s07-c4",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s08-c1",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s08-c2",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s08-c3",
+  "grade": "B",
+  "window_raw": [
+   3.8,
+   7.0
+  ],
+  "file": "EP02-s08-c3-1080p.mp4",
+  "bytes": 3767640,
+  "sha256": "02dfb196b7a7ad010d5955541b754168a6fb2ef56136c493a0390eb5b4ba08e0",
+  "dur": 3.208,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "76"
+ },
+ {
+  "cut": "s09-c1",
+  "grade": "B",
+  "window_raw": [
+   0.0,
+   2.2
+  ],
+  "file": "EP02-s09-c1-1080p.mp4",
+  "bytes": 2157490,
+  "sha256": "ed25079cff59d251da99152693b37012aae61f61d1a3803c99c43aaddbd33d8f",
+  "dur": 2.208,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "53"
+ },
+ {
+  "cut": "s09-c2",
+  "grade": "B",
+  "window_raw": [
+   2.3,
+   7.0
+  ],
+  "file": "EP02-s09-c2-1080p.mp4",
+  "bytes": 4999938,
+  "sha256": "3fd47ebc68c41990fc17b6a1c69b326126275fef4d7bf98c49e6097cd86b098b",
+  "dur": 4.708,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "112"
+ },
+ {
+  "cut": "s09-c3",
+  "grade": "C",
+  "file": null
+ },
+ {
+  "cut": "s09-c4",
+  "grade": "B",
+  "window_raw": [
+   2.3,
+   5.7
+  ],
+  "file": "EP02-s09-c4-1080p.mp4",
+  "bytes": 3047328,
+  "sha256": "a556e132ade9737ea16e7f070bbca70c658121711d8f421d88b9727da3839b4c",
+  "dur": 3.416,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "81"
+ },
+ {
+  "cut": "s10-c1",
+  "grade": "B",
+  "window_raw": [
+   3.9,
+   6.3
+  ],
+  "file": "EP02-s10-c1-1080p.mp4",
+  "bytes": 3286845,
+  "sha256": "dc0007579e17e7a5f95719c825aa8061f8f8df6ed66053234d72f24e1e4fc5d3",
+  "dur": 2.417,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "58"
+ },
+ {
+  "cut": "s10-c2",
+  "grade": "B",
+  "window_raw": [
+   5.2,
+   7.3
+  ],
+  "file": "EP02-s10-c2-1080p.mp4",
+  "bytes": 3381686,
+  "sha256": "f0e27ea709b443cd3b055c707fc7c203c386a58aa6694ac385b80fd639705b98",
+  "dur": 2.1,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "50"
+ },
+ {
+  "cut": "s10-c3",
+  "grade": "A",
+  "window_raw": null,
+  "file": "EP02-s10-c3-1080p.mp4",
+  "bytes": 4467789,
+  "sha256": "5ae4312b72bde7320d68a1ec02500e3227d244b8e1e3551dfe79c6a1ca42ce09",
+  "dur": 3.042,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "73"
+ },
+ {
+  "cut": "s10-c4",
+  "grade": "A",
+  "window_raw": null,
+  "file": "EP02-s10-c4-1080p.mp4",
+  "bytes": 4649977,
+  "sha256": "a84b3c54b6424530cd623291bf16b852d902723c626e2108455f26e099e0512c",
+  "dur": 3.042,
+  "w": 1080,
+  "h": 1920,
+  "fps": "24/1",
+  "frames": "73"
+ }
+]
